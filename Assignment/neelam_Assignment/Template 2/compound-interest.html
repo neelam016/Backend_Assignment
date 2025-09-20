@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Compound Interest Layout</title>
+  <link rel="stylesheet" href="common-template-two.css">
+</head>
+<body>
+
+<div class="container">
+  <!-- Arrow Column -->
+  <div class="arrow-col">
+    <div class="arrow arrow1">➜</div>
+    <div class="arrow arrow2">➜</div>
+    <div class="arrow arrow3">➜</div>
+    <div class="arrow arrow4">➜</div>
+    <div class="arrow arrow5">➜</div>
+    <div class="arrow arrow6">➜</div>
+    <div class="arrow arrow7">➜</div>
+  </div>
+
+  <!-- Left Column -->
+  <div class="left-col">
+    <div class="step">
+      <span class="numbox">10000</span>
+      <span>=</span>
+      <div class="bracket">
+        <span class="thirdBracket">[</span> 1 +
+        <span class="fraction">
+          <span class="top varbox R">r</span>
+          <span class="bottom">100</span>
+        </span> <span class="thirdBracket">]</span> <sup>2</sup>
+      </div>
+      <span>=</span>
+      <span class="numbox">12100</span>
+    </div>
+
+    <div style="position: relative; left:130px; display: flex;flex-direction: column ; row-gap: 10px;">
+      <div class="step">
+        <div class="bracket">  <span class="thirdBracket">[</span> 1 +
+          <span class="fraction">
+            <span class="top varbox R">r</span>
+            <span class="bottom">100</span>
+          </span> <span class="thirdBracket">]</span><sup>2</sup>
+        </div>
+        <span>=</span>
+        <span class="fraction">
+          <span class="top">12100</span>
+          <span class="bottom">10000</span>
+        </span>
+      </div>
+
+      <div class="step">
+        <div class="bracket">  <span class="thirdBracket">[</span> 1 +
+          <span class="fraction">
+            <span class="top varbox R">r</span>
+            <span class="bottom">100</span>
+          </span>  <span class="thirdBracket">]</span><sup>2</sup>
+        </div>
+        <span>=</span>
+        <span class="fraction">
+          <span class="top">121</span>
+          <span class="bottom">100</span>
+        </span>
+      </div>
+
+      <div class="step">
+        <div class="bracket"> <span class="thirdBracket">[</span> 1 +
+          <span class="fraction">
+            <span class="top varbox R">r</span>
+            <span class="bottom">100</span>
+          </span>  <span class="thirdBracket">]</span>
+        </div>
+
+        <span>=</span>
+        <span class="fraction">
+          <span class="top"><span class="numbox num1">11</span></span>
+          <span class="bottom">10</span>
+        </span>
+      </div>
+      
+      <div class="step">
+        <div class="bracket">
+          <span class="thirdBracket">[</span>
+          <span class="fraction">
+            <span class="top varbox R">r</span>
+            <span class="bottom">100</span>
+          </span>
+          <span class="thirdBracket">]</span>
+        </div>
+        <span>=</span>
+        <span class="fraction">
+            <span class="top"><span class="numbox num1">11</span> - <span class="numbox num0">10</span></span>
+            <span class="bottom"><span class="numbox num0">10</span></span>
+          </span>
+      </div>
+      
+      <div class="step">
+        <div class="bracket">
+          <span class="thirdBracket">[</span>
+          <span class="fraction">
+            <span class="top varbox R">r</span>
+            <span class="bottom">100</span>
+          </span>
+          <span class="thirdBracket">]</span>
+        </div>
+        <span>=</span>
+        <span class="fraction">
+            <span class="top"><span class="numbox num0">1</span></span>
+            <span class="bottom"><span class="numbox num0">10</span></span>
+          </span>
+      </div>
+      
+
+      <div class="step">
+        <span>r</span>
+        <span>=</span>
+        <span class="numbox">10%</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Right Column -->
+  <div class="right-col">
+    <div class="right-top-box">
+        <img src="interesticon.png" alt="icon">
+        <div class="vertical-content">
+          <span>Interest Compounded Annually</span>
+  
+          <!-- ARROW + BLACKBOX WRAPPER -->
+          <div class="blackbox-container">
+            <div class="long-arrow"></div>
+            <div class="blackbox" style="color: #000;">
+              <span class="numbox">10000</span>
+              <span class="numbox num3">2</span>
+              <span class="numbox">12100</span>
+            </div>
+          </div>
+  
+          <span style="text-align: center;">years</span>
+        </div>
+      </div>
+
+      <div class="blackbox" style="padding-left: 35px;">
+        Amount of the same sum in 3 years at<br />
+        the same rate of compound interest
+      </div>
+  
+      <div style="position: relative;left: 126px; display: flex; flex-direction: column; row-gap: 20px;">
+        <div class="calc-line">
+          <span>=</span>
+          <span class="numbox">10000</span>
+          <span class="bracket">  <span class="thirdBracket">[</span>1 +
+            <span class="fraction">
+              <span class="top">10</span>
+              <span class="bottom">100</span>
+            </span>  <span class="thirdBracket">]</span> <sup>3</sup>
+          </span>
+        </div>
+  
+        <div class="calc-line">
+          <span>=</span>
+          <span class="numbox">10000</span>
+          <span>×</span>
+          <span class="fraction">
+            <span class="top">11</span>
+            <span class="bottom">10</span>
+          </span>
+          <span>×</span>
+          <span class="fraction">
+            <span class="top">11</span>
+            <span class="bottom">10</span>
+          </span>
+          <span>×</span>
+          <span class="fraction">
+            <span class="top">11</span>
+            <span class="bottom">10</span>
+          </span>
+        </div>
+  
+        <div class="calc-line">
+          <span>=</span>
+          <span class="highlight">13310</span>
+        </div>
+      </div>
+  </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Trigonometry</title>
+  <link rel="stylesheet" href="common-template-one.css">
+
+</head>
+<body>
+  <div class="container">
+    <div>
+      <div class="explanation-box-1">
+        <div class="math-box">
+          Given: <span style="background:#ED8392; color:black; padding:4px 8px; border-radius:6px;">sin θ = 3/5</span>
+        </div>
+        <div style="border: 2px solid #ccc;border-radius: 10px;background: #F2F2F2;">
+          <div class="math-box">
+            <div>Opposite (AB) = 3, Hypotenuse (AC) = 5</div>
+            <div><img src="arrow.png" alt="arrow" class="arrow-img"></div>
+            <div>Adjacent (BC) = √(5² - 3²) = √(25 - 9) = √16 = 4</div>
+          </div>
+        </div>
+        <div class="fraction-container">
+          <span>(cos θ) =</span>
+          <div class="fraction">
+            <div>BC</div>
+            <div class="line-by"></div>
+            <div>AC</div>
+          </div>
+          <span>=</span>
+          <div class="fraction">
+            <div>4</div>
+            <div class="line-by"></div>
+            <div>5</div>
+          </div>
+        </div>
+        <div class="fraction-container" style="margin-left: 190px;">
+          <span>=</span>
+          <div class="answer-box">4 / 5</div>
+        </div>
+      </div>
+    </div>
+    <div style="display: flex;flex-direction: column;">
+      <div class="triangle-diagram">
+        <div class="side ab"></div>
+        <div class="side bc"></div>
+        <svg class="side-ac-line" width="240" height="140">
+          <!-- Triangle fill -->
+          <polygon points="0,140 0,0 240,140" fill="rgba(173, 216, 230, 0.2)" />
+          <!-- Hypotenuse line -->
+          <line x1="0" y1="0" x2="240" y2="140" stroke="black" stroke-width="4" />
+        </svg>
+        <div class="label point-a">A</div>
+        <div class="label point-b">B</div>
+        <div class="label point-c">C</div>
+        <div class="dimension ab-label">3 cm</div>
+        <div class="dimension bc-label">4 cm</div>
+        <div class="dimension ac-label">5 cm</div>
+      </div>
+      <div class="formulaBoxUltimate" >
+        <div class="formula-table" style="border-radius: 10px 10px 0px 0px;">
+          <div class="fraction-container">
+            cos θ =
+            <div class="fraction">
+              <div>Adjacent</div>
+              <div class="linel-by"></div>
+              <div>Hypotenuse</div>
+            </div>
+          </div>
+        </div>
+        <div class="formula-table" style="border-radius: 0px 0px 10px 10px;">
+          <div class="fraction-container">
+            Substitute:
+            <div class="fraction">
+              <div>4</div>
+              <div class="linel-by"></div>
+              <div>5</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
